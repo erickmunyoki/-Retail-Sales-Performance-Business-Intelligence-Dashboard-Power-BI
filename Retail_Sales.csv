@@ -39,3 +39,5 @@ SaleID,SaleDate,Branch,ProductID,Quantity,PaymentMethod
 5038,2026-03-25,Nairobi,112,7,M-Pesa
 5039,2026-03-27,Narok,114,8,Cash
 5040,2026-03-29,Machakos,115,21,M-Pesa
+5041, 2026-03-30,Kitui,116,Card
+5042, 2026-04-,Makueni,117,M-Pesa
